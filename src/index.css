@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+/* Variables for harmony */
+:root {
+  --main-bg: #eaf4ef;
+  --primary: #4f8a6f;
+  --primary-soft: #6fa98a;
+  --shadow-light: #ffffff;
+  --shadow-dark: #c8d8d0;
+}
+
+/* Body */
+body {
+  background-color: var(--main-bg);
+}
+
+/* Inputs */
+.Einput,
+.Dinput {
+  box-shadow: inset 3px 3px 6px var(--shadow-dark),
+              inset -3px -3px 6px var(--shadow-light);
+  border: none;
+  background: var(--main-bg);
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* Buttons */
+.Ebtn,
+.Dbtn {
+  background-color: var(--primary);
+  color: white;
+  border-radius: 10px;
+  padding: 8px 16px;
+  box-shadow: 4px 4px 8px var(--shadow-dark),
+              -4px -4px 8px var(--shadow-light);
+  transition: 0.2s ease;
+}
+
+.Ebtn:hover,
+.Dbtn:hover {
+  background-color: var(--primary-soft);
+}
+
+.Ebtn:active,
+.Dbtn:active {
+  box-shadow: inset 3px 3px 6px var(--shadow-dark),
+              inset -3px -3px 6px var(--shadow-light);
+  transform: scale(0.95);
+}
